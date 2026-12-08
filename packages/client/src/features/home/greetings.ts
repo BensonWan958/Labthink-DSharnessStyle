@@ -2,7 +2,7 @@
 export const WEEKDAY_NAMES = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday']
 
 /**
- * The classic hero's welcomes, à la Claude Code's rotating greetings. Each
+ * The classic hero's welcomes, one line per time-of-day slot. Each
  * time-of-day slot has its own pool — the night slot runs past midnight,
  * so its hours count on from 24 — and a few lines fit any hour. `{name}`
  * is the user's name, `{weekday}` today's.
@@ -21,7 +21,7 @@ export const HERO_GREETING_SLOTS = [
     'Midday check-in, {name}?',
   ] },
   { from: 14, to: 18, lines: [
-    'Coffee and Claude time?',
+    'Coffee with Labthink-DSharnessStyle?',
     'Good afternoon, {name}.',
     'How’s the day going, {name}?',
     'Afternoon, {name}. What’s next?',

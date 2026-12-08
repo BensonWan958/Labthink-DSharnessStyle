@@ -121,7 +121,7 @@ const BUILD_ID_SLOT = '%%BUILD_ID%%'
 
 /** The host factory supplies external require and receives apply through module.exports. */
 const FACTORY_OPEN = `/**
- * Claude Style — Claude Code Desktop theme for the DeepSeek Harness web GUI.
+ * Labthink-DSharnessStyle — theme for the DeepSeek Harness web GUI.
  * GENERATED FILE — do not edit. Source lives in packages/client/src/; \`npm run build\` bundles it.
  * Contains the Sodium rendering engine, licensed under the PolyForm Shield License 1.0.0
  * rather than MIT; see docs/NOTICE.md and packages/client/src/features/sodium/LICENSE.

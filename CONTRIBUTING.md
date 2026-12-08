@@ -1,6 +1,6 @@
 # 贡献指南
 
-感谢你帮助改进 `dsh-claude-style`！
+感谢你帮助改进 `Labthink-DSharnessStyle`！
 
 ## 修复问题
 

@@ -1,5 +1,5 @@
 {
   "questionCardTitle": { "zh": "重绘提问卡片", "en": "Question card restyle" },
-  "questionCardDesc": { "zh": "将模型提问卡片重绘为 Claude 风格并置于对话末尾。", "en": "Restyle model question cards in Claude style at the end of the conversation." },
+  "questionCardDesc": { "zh": "将模型提问卡片重绘为 Labthink-DSharnessStyle 风格并置于对话末尾。", "en": "Restyle model question cards in Labthink-DSharnessStyle style at the end of the conversation." },
   "questionCustom": { "zh": "其他", "en": "Other" }
 }

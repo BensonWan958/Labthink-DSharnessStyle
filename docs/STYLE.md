@@ -1,6 +1,6 @@
 # Style Guide · 设计令牌
 
-Design tokens and cross-feature visual rules for `dsh-claude-style`.
+Design tokens and cross-feature visual rules for `Labthink-DSharnessStyle`.
 
 ## Where values live
 
