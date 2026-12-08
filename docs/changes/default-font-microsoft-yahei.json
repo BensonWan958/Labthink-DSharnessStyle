@@ -1,0 +1,8 @@
+{
+  "at": "2026-12-08",
+  "group": "improvements",
+  "order": 1,
+  "external": true,
+  "zh": "将主题默认字体改为微软雅黑，代码字体保持原有设置",
+  "en": "Set Microsoft YaHei as the theme's default font and keep the code font unchanged"
+}

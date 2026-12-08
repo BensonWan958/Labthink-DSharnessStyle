@@ -1,0 +1,8 @@
+{
+  "at": "2026-12-08",
+  "group": "improvements",
+  "order": 0,
+  "external": true,
+  "zh": "将主题的品牌标记、文字标识与模型行图标替换为 Labthink 图标，侧栏按品牌行尺寸显示彩色标识，界面文案同步改为 Labthink",
+  "en": "Replace the theme's brand marks, wordmark and model-row lockup with Labthink artwork, size the coloured mark to the sidebar brand row and update the visible copy"
+}

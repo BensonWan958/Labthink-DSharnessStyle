@@ -1,0 +1,8 @@
+{
+  "at": "2026-12-08",
+  "group": "improvements",
+  "order": 2,
+  "external": true,
+  "zh": "对外包名、仓库地址与安装命令统一改为 Labthink-DSharnessStyle",
+  "en": "Unify the public package name, repository address and install command under Labthink-DSharnessStyle"
+}
