@@ -19,7 +19,7 @@ export const COMPOSER_LIVE_STYLE_ID = 'dsh-claude-style-composer-live'
 export const COMPOSER_LIVE_ATTR = 'data-dsh-claude-composer-live'
 
 /** Fallback profile entry id used when the running loader id is unavailable. */
-export const SETTINGS_ENTRY_FALLBACK = 'ui-skin-claude-style'
+export const SETTINGS_ENTRY_FALLBACK = 'ui-skin-labthink-dsharnessstyle'
 /** These tags keep host and sibling stylesheet removal away from this package (D9). */
 export const STYLE_PLUGIN_CSS = `${PACKAGE_NAME}/client.css`
 export const SURFACE_PLUGIN_CSS = `${PACKAGE_NAME}/surface.css`

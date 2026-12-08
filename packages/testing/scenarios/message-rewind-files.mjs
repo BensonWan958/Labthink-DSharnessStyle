@@ -25,7 +25,7 @@ function messageRewindFilesScenario({ check }) {
     },
     prompt: PROMPT,
     patch: [
-      '- id: ui-skin-claude-style',
+      '- id: ui-skin-labthink-dsharnessstyle',
       '  config:',
       '    messageActions: true',
     ],

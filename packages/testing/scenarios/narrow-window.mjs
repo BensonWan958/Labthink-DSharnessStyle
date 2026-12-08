@@ -531,7 +531,7 @@ function narrowWindowScenario({ check, observe }) {
     viewport: { ...WINDOW },
     /** The preference travels the host's own path, as the statistics' line does (stats-position.mjs). */
     patch: [
-      '- id: ui-skin-claude-style',
+      '- id: ui-skin-labthink-dsharnessstyle',
       '  config:',
       '    headerBand: true',
     ],

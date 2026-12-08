@@ -1,0 +1,8 @@
+{
+  "at": "2026-12-08",
+  "group": "fixes",
+  "order": 0,
+  "external": true,
+  "zh": "插件补丁的 name 与包名一致，入口 id 与皮肤注册 id 一致，确保浏览器模块加载并启用主题",
+  "en": "The bundle patch name matches the package name and the entry id matches the skin wiring id so the browser module loads and applies the theme"
+}

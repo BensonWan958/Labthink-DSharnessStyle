@@ -91,7 +91,7 @@ function streamJitterScenario({ check }, statsPosition = 'off') {
   return {
     script: 'paced',
     ...(statsPosition === 'off' ? {} : { patch: [
-      '- id: ui-skin-claude-style',
+      '- id: ui-skin-labthink-dsharnessstyle',
       '  config:',
       `    statsPosition: ${statsPosition}`,
     ] }),

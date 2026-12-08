@@ -64,7 +64,7 @@ export function sessionPanelClearanceScenario({ check }) {
     prompt: 'Write the clearance files.',
     delayMs: 60,
     patch: [
-      '- id: ui-skin-claude-style',
+      '- id: ui-skin-labthink-dsharnessstyle',
       '  config:',
       "    pageZoom: '60'",
     ],

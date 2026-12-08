@@ -164,7 +164,7 @@ function statsPositionScenario({ check }) {
     script: 'greeting',
     prompt: 'hello there',
     patch: [
-      '- id: ui-skin-claude-style',
+      '- id: ui-skin-labthink-dsharnessstyle',
       '  config:',
       '    statsPosition: inline',
       '    statsFooterCounts: true',

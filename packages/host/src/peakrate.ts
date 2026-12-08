@@ -32,8 +32,8 @@ export const PEAKRATE_CATALOG_FILE = 'peakrate-catalog.json'
  * once a day, so every install downloads a validated file.
  */
 export const PEAKRATE_CATALOG_URLS = [
-  'https://cdn.jsdelivr.net/gh/Nwflower/dsh-claude-style@master/packages/host/data/peakrate-catalog.json',
-  'https://raw.githubusercontent.com/Nwflower/dsh-claude-style/master/packages/host/data/peakrate-catalog.json',
+  'https://cdn.jsdelivr.net/gh/BensonWan958/Labthink-DSharnessStyle@master/packages/host/data/peakrate-catalog.json',
+  'https://raw.githubusercontent.com/BensonWan958/Labthink-DSharnessStyle/master/packages/host/data/peakrate-catalog.json',
 ]
 
 /** How long a fetched catalog counts as current. */

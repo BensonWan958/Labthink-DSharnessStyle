@@ -74,7 +74,7 @@ function workspaceSelectionScenario() {
     script: 'greeting',
     prompt: 'hello there',
     trace: false,
-    patch: ['- id: ui-skin-claude-style', '  config:', '    brand: deepseek', '    autoPopover: account', '    modelPicker: false'],
+    patch: ['- id: ui-skin-labthink-dsharnessstyle', '  config:', '    brand: deepseek', '    autoPopover: account', '    modelPicker: false'],
     async beforeSend(context) {
       const { page, notes } = context
       const canceled = await createWorkspace(context, 'workspace-canceled')

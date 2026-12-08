@@ -247,7 +247,7 @@ function statsFooterScenario({ check }) {
     script: 'greeting',
     prompt: 'hello there',
     patch: [
-      '- id: ui-skin-claude-style',
+      '- id: ui-skin-labthink-dsharnessstyle',
       '  config:',
       '    statsPosition: footer',
       '    composerBottomGap: compact',
@@ -283,7 +283,7 @@ function statsOverlayScenario({ check }) {
     script: 'greeting',
     prompt: 'hello there',
     patch: [
-      '- id: ui-skin-claude-style',
+      '- id: ui-skin-labthink-dsharnessstyle',
       '  config:',
       '    statsPosition: off',
     ],

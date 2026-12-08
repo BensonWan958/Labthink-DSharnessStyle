@@ -15,7 +15,7 @@ const CANVAS = surface.property('brand.custom-canvas-light')
 const MARK = surface.property('brand.custom-mark')
 
 const PATCH = [
-  '- id: ui-skin-claude-style',
+  '- id: ui-skin-labthink-dsharnessstyle',
   '  config:',
   '    paletteColors: company-ocean',
   '    paletteSchemes:',
@@ -93,7 +93,7 @@ async function upload(page) {
     const light = await make('#ffffff')
     const dark = await make('#000000')
     const put = async (slot, body, type) => {
-      const response = await fetch('/dsh-claude-style/branding/asset?id=company-primary&slot=' + slot, { method: 'PUT', headers: { 'content-type': type }, body })
+      const response = await fetch('/labthink-dsharnessstyle/branding/asset?id=company-primary&slot=' + slot, { method: 'PUT', headers: { 'content-type': type }, body })
       if (!response.ok) throw new Error('preset upload failed: ' + response.status)
     }
     await put('mark-light', light, 'image/png')

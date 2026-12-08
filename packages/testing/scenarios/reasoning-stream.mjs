@@ -150,7 +150,7 @@ function reasoningStreamScenario({ check }) {
     script: 'think',
     prompt: 'think it through',
     patch: [
-      '- id: ui-skin-claude-style',
+      '- id: ui-skin-labthink-dsharnessstyle',
       '  config:',
       '    reasoningDisplay: stepped',
     ],
@@ -287,7 +287,7 @@ function reasoningContinuousScenario({ check }) {
     script: 'think',
     prompt: 'think it through',
     patch: [
-      '- id: ui-skin-claude-style',
+      '- id: ui-skin-labthink-dsharnessstyle',
       '  config:',
       '    motion: full',
       '    reasoningDisplay: continuous',

@@ -19,10 +19,10 @@
 
 /** The routes under test (packages/contracts/src/routes.ts). */
 const ROUTES = {
-  status: '/dsh-claude-style/brand',
-  mark: '/dsh-claude-style/brand/mark',
-  wordmark: '/dsh-claude-style/brand/wordmark',
-  asset: '/dsh-claude-style/branding/asset',
+  status: '/labthink-dsharnessstyle/brand',
+  mark: '/labthink-dsharnessstyle/brand/mark',
+  wordmark: '/labthink-dsharnessstyle/brand/wordmark',
+  asset: '/labthink-dsharnessstyle/branding/asset',
 }
 
 /** The preset the moved images land in: the first free id of an empty home. */

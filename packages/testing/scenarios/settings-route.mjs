@@ -12,7 +12,7 @@ async function openSkinSettings(page) {
   const settings = page.locator(SETTINGS_PAGE)
   if (await settings.isVisible()) return
   const dialog = page.getByRole('dialog')
-  const name = { name: 'Labthink-DSharnessStyle', exact: true }
+  const name = { name: 'labthink-dsharnessstyle', exact: true }
   const entry = dialog.getByRole('button', name).or(dialog.getByRole('tab', name)).or(dialog.getByRole('link', name))
   const menuItem = page.getByRole('menu').getByRole('menuitem')
   // The host marks the account menu's Settings entry with its effective shortcut.
