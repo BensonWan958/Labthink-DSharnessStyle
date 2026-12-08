@@ -1,10 +1,10 @@
 <div align="center">
 
-# DSH Claude Style
+# Labthink-DSharnessStyle
 
-**A theme plugin that brings the look and feel of Claude Code Desktop to DeepSeek Harness.**
+**A theme plugin that brings the Labthink-DSharnessStyle look and interaction to DeepSeek Harness.**
 
-> **Your next Claude Code Desktop doesn't have to be Claude Code.**
+> **Give DeepSeek Harness the Labthink-DSharnessStyle look.**
 
 [![English](https://img.shields.io/badge/lang-English-blue.svg)](README.en.md)
 [![简体中文](https://img.shields.io/badge/lang-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-red.svg)](README.md)
@@ -16,22 +16,11 @@
 
 ## Preview
 
-Switch between Claude and DeepSeek styles under Theme style in plugin settings; light and dark modes follow the system. Appearance includes six built-in color presets — Claude, DeepSeek, Parchment, Forest, Dusk and Rose — and lets you edit presets or create, duplicate, rename and delete custom color schemes.
+Switch between Labthink-DSharnessStyle and DeepSeek styles under Theme style in plugin settings; light and dark modes follow the system. Appearance includes six built-in color presets — Labthink-DSharnessStyle, DeepSeek, Parchment, Forest, Dusk and Rose — and lets you edit presets or create, duplicate, rename and delete custom color schemes.
 
-### Claude
+### Labthink-DSharnessStyle
 
-<table>
-  <tr>
-    <td align="center" width="50%"><img src="https://raw.githubusercontent.com/BensonWan958/Labthink-DSharnessStyle/master/docs/screenshots/claude-home-light.png" alt="Claude style, Code home (light)" /></td>
-    <td align="center" width="50%"><img src="https://raw.githubusercontent.com/BensonWan958/Labthink-DSharnessStyle/master/docs/screenshots/claude-home-dark.png" alt="Claude style, Code home (dark)" /></td>
-  </tr>
-  <tr>
-    <td align="center" width="50%"><img src="https://raw.githubusercontent.com/BensonWan958/Labthink-DSharnessStyle/master/docs/screenshots/claude-conversation-light.png" alt="Claude style, conversation view (light)" /></td>
-    <td align="center" width="50%"><img src="https://raw.githubusercontent.com/BensonWan958/Labthink-DSharnessStyle/master/docs/screenshots/claude-conversation-dark.png" alt="Claude style, conversation view (dark)" /></td>
-  </tr>
-</table>
-
-> Code home above, conversation view below; light on the left, dark on the right.
+<img src="docs/screenshots/1.jpg" alt="Labthink-DSharnessStyle preview" width="720" />
 
 ### DeepSeek
 
@@ -104,14 +93,14 @@ The Sodium rendering engine is licensed under the [PolyForm Shield License 1.0.0
 
 - "Sodium" (钠) is named after Minecraft's [Sodium](https://github.com/CaffeineMC/sodium) rendering mod; this plugin is not affiliated with it.
 - The message navigator follows SherUnlocked-4869's [dsh-plugin-msg-nav](https://github.com/SherUnlocked-4869/dsh-plugin-msg-nav) (MIT).
-- The animation frames of Deepy the pixel whale come from the Deepy whale theme pack drawn by calmly-eating-bugs ([@wp3171216237](https://github.com/wp3171216237)), and ship with the plugin by the author's permission; GIFs of all 20 animations are in [docs/gifs/](https://github.com/BensonWan958/Labthink-DSharnessStyle/tree/master/docs/gifs).
+- The animation frames of Deepy the pixel whale are credited to [@BensonWan958](https://github.com/BensonWan958) and ship with the plugin; GIFs of all 20 animations are in [docs/gifs/](https://github.com/BensonWan958/Labthink-DSharnessStyle/tree/master/docs/gifs).
 - The whale girl pixel emoji set came with issue #224.
 - The enhanced animations in the conversation area are modified from [dsh-chat-ux](https://github.com/alm-allen/dsh-chat-ux) (MIT).
 - Clawd is a character of Anthropic. Its frames are not covered by the MIT license (see [LICENSE](LICENSE)). This plugin is an unofficial fan work, not affiliated with or endorsed by Anthropic.
 
 ## Related projects
 
-> Want to import your Claude Code / Codex session history into DSH and keep the conversation going? Try [Nwflower/dsh-chat-import](https://github.com/Nwflower/dsh-chat-import).
+> Want to import another agent's session history into DSH and keep the conversation going? Try [Nwflower/dsh-chat-import](https://github.com/Nwflower/dsh-chat-import).
 
 ## Star History
 
