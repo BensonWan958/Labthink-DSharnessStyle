@@ -1,0 +1,8 @@
+{
+  "at": "2026-12-08",
+  "group": "improvements",
+  "order": 3,
+  "external": true,
+  "zh": "公开文档、设置文案与截图清单统一使用 Labthink-DSharnessStyle，预览只显示一张图片",
+  "en": "Unify public docs, settings copy and the screenshot list under Labthink-DSharnessStyle with a single preview image"
+}

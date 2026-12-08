@@ -32,7 +32,7 @@
   "backgroundOpacityTrackLabel": { "zh": "拖动调整背景不透明度", "en": "Drag to set the background opacity" },
   "backgroundOpacityReset": { "zh": "恢复默认", "en": "Reset" },
   "brandDeepseek": { "zh": "DeepSeek", "en": "DeepSeek" },
-  "brandClaude": { "zh": "Claude", "en": "Claude" },
+  "brandClaude": { "zh": "Labthink-DSharnessStyle", "en": "Labthink-DSharnessStyle" },
   "brandNameTitle": { "zh": "品牌名称", "en": "Brand name" },
   "brandNameEdit": { "zh": "编辑品牌名称", "en": "Edit the brand name" },
   "brandNamePlaceholder": { "zh": "所选品牌", "en": "The chosen brand" },
@@ -135,7 +135,7 @@
   "tabMotion": { "zh": "动效", "en": "Motion" },
   "paletteTitle": { "zh": "主题配色", "en": "Theme colours" },
   "typefaceTitle": { "zh": "字体", "en": "Typefaces" },
-  "typefaceClaude": { "zh": "Claude", "en": "Claude" },
+  "typefaceClaude": { "zh": "Labthink-DSharnessStyle", "en": "Labthink-DSharnessStyle" },
   "typefaceSystem": { "zh": "系统无衬线", "en": "System sans" },
   "typefaceHost": { "zh": "默认字体", "en": "Default" },
   "typefaceRoleProse": { "zh": "正文字体", "en": "Prose" },
@@ -164,6 +164,6 @@
   "conversationComposerNote": { "zh": "仅在「重绘输入框」覆盖对话页时生效。", "en": "Takes effect only while Input box restyle covers the conversation." },
   "experimental": { "zh": "实验性", "en": "Experimental" },
   "unavailable": { "zh": "设置保存失败，请重试。", "en": "The settings change could not be saved. Try again." },
-  "title": { "zh": "Claude Style", "en": "Claude Style" },
+  "title": { "zh": "Labthink-DSharnessStyle", "en": "Labthink-DSharnessStyle" },
   "composerRequired": { "zh": "「重绘输入框」设为「关闭」时不生效。", "en": "Inactive while Input box restyle is Off." }
 }

@@ -1,10 +1,10 @@
 <div align="center">
 
-# DSH Claude Style
+# Labthink-DSharnessStyle
 
-**为 DeepSeek Harness 复刻 Claude Code Desktop 风格与交互体验的主题插件。**
+**为 DeepSeek Harness 打造 Labthink-DSharnessStyle 视觉与交互体验的主题插件。**
 
-> **你的下一个 Claude Code Desktop，何必是 Claude Code。**
+> **为 DeepSeek Harness 换上 Labthink-DSharnessStyle。**
 
 [![简体中文](https://img.shields.io/badge/lang-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-red.svg)](README.md)
 [![English](https://img.shields.io/badge/lang-English-blue.svg)](README.en.md)
@@ -16,22 +16,11 @@
 
 ## 预览
 
-在插件设置的「主题风格」中切换 Claude 与 DeepSeek 风格，明暗外观跟随系统。外观设置内置 Claude、DeepSeek、羊皮纸、森林、暮色、蔷薇六套配色预设，支持修改预设，或新建、复制、重命名与删除配色方案。
+在插件设置的「主题风格」中切换 Labthink-DSharnessStyle 与 DeepSeek 风格，明暗外观跟随系统。外观设置内置 Labthink-DSharnessStyle、DeepSeek、羊皮纸、森林、暮色、蔷薇六套配色预设，支持修改预设，或新建、复制、重命名与删除配色方案。
 
-### Claude
+### Labthink-DSharnessStyle
 
-<table>
-  <tr>
-    <td align="center" width="50%"><img src="https://raw.githubusercontent.com/BensonWan958/Labthink-DSharnessStyle/master/docs/screenshots/claude-home-light.png" alt="Claude 风格编程首页（浅色）" /></td>
-    <td align="center" width="50%"><img src="https://raw.githubusercontent.com/BensonWan958/Labthink-DSharnessStyle/master/docs/screenshots/claude-home-dark.png" alt="Claude 风格编程首页（深色）" /></td>
-  </tr>
-  <tr>
-    <td align="center" width="50%"><img src="https://raw.githubusercontent.com/BensonWan958/Labthink-DSharnessStyle/master/docs/screenshots/claude-conversation-light.png" alt="Claude 风格对话界面（浅色）" /></td>
-    <td align="center" width="50%"><img src="https://raw.githubusercontent.com/BensonWan958/Labthink-DSharnessStyle/master/docs/screenshots/claude-conversation-dark.png" alt="Claude 风格对话界面（深色）" /></td>
-  </tr>
-</table>
-
-> 编程首页（上），对话界面（下）；浅色在左，深色在右。
+<img src="docs/screenshots/1.jpg" alt="Labthink-DSharnessStyle 预览" width="720" />
 
 ### DeepSeek
 
@@ -104,14 +93,14 @@ dsh plugin --profile web add BensonWan958/Labthink-DSharnessStyle#dist      # Gi
 
 - 「钠 / Sodium」取名致敬 Minecraft 的 [Sodium](https://github.com/CaffeineMC/sodium) 渲染优化模组，本插件与它无关。
 - 消息导航参考 SherUnlocked-4869 的 [dsh-plugin-msg-nav](https://github.com/SherUnlocked-4869/dsh-plugin-msg-nav)（MIT）。
-- Deepy 小鲸鱼的动画帧图来自 calmly-eating-bugs（[@wp3171216237](https://github.com/wp3171216237)）绘制的主题包，经作者授权随插件发布；全部 20 个动画的 GIF 见 [docs/gifs/](https://github.com/BensonWan958/Labthink-DSharnessStyle/tree/master/docs/gifs)。
+- Deepy 小鲸鱼的动画帧图由 [@BensonWan958](https://github.com/BensonWan958) 提供，随插件发布；全部 20 个动画的 GIF 见 [docs/gifs/](https://github.com/BensonWan958/Labthink-DSharnessStyle/tree/master/docs/gifs)。
 - 鲸娘像素表情来自 issue #224。
 - 对话区的增强动效改自 [dsh-chat-ux](https://github.com/alm-allen/dsh-chat-ux)（MIT）。
 - Clawd 是 Anthropic 的角色形象，其帧图不在 MIT 许可范围内（见 [LICENSE](LICENSE)）。本插件是非官方爱好者作品，与 Anthropic 没有关联。
 
 ## 友链
 
-> 想把 Claude Code / Codex 等外部代理的会话历史导入 DSH 接着聊？推荐作者的另一个插件 [dsh-chat-import](https://github.com/Nwflower/dsh-chat-import) — [Nwflower/dsh-chat-import](https://github.com/Nwflower/dsh-chat-import)。
+> 想把外部代理的会话历史导入 DSH 接着聊？推荐作者的另一个插件 [dsh-chat-import](https://github.com/Nwflower/dsh-chat-import) — [Nwflower/dsh-chat-import](https://github.com/Nwflower/dsh-chat-import)。
 
 ## Star History
 
