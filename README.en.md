@@ -22,36 +22,6 @@ Switch between Labthink-DSharnessStyle and DeepSeek styles under Theme style in 
 
 <img src="docs/screenshots/1.jpg" alt="Labthink-DSharnessStyle preview" width="720" />
 
-### DeepSeek
-
-<table>
-  <tr>
-    <td align="center" width="50%"><img src="https://raw.githubusercontent.com/BensonWan958/Labthink-DSharnessStyle/master/docs/screenshots/deepseek-home-light.png" alt="DeepSeek style, Code home (light)" /></td>
-    <td align="center" width="50%"><img src="https://raw.githubusercontent.com/BensonWan958/Labthink-DSharnessStyle/master/docs/screenshots/deepseek-home-dark.png" alt="DeepSeek style, Code home (dark)" /></td>
-  </tr>
-  <tr>
-    <td align="center" width="50%"><img src="https://raw.githubusercontent.com/BensonWan958/Labthink-DSharnessStyle/master/docs/screenshots/deepseek-conversation-light.png" alt="DeepSeek style, conversation view (light)" /></td>
-    <td align="center" width="50%"><img src="https://raw.githubusercontent.com/BensonWan958/Labthink-DSharnessStyle/master/docs/screenshots/deepseek-conversation-dark.png" alt="DeepSeek style, conversation view (dark)" /></td>
-  </tr>
-</table>
-
-> Deepy the pixel whale stands on the input box across eight states:
-
-<table>
-  <tr>
-    <td align="center" width="25%"><img src="https://raw.githubusercontent.com/BensonWan958/Labthink-DSharnessStyle/master/docs/gifs/idle.gif" width="120" alt="Idle" /><br />Idle</td>
-    <td align="center" width="25%"><img src="https://raw.githubusercontent.com/BensonWan958/Labthink-DSharnessStyle/master/docs/gifs/thinking.gif" width="120" alt="Thinking" /><br />Thinking</td>
-    <td align="center" width="25%"><img src="https://raw.githubusercontent.com/BensonWan958/Labthink-DSharnessStyle/master/docs/gifs/typing.gif" width="120" alt="Answering and calling tools" /><br />Answering and calling tools</td>
-    <td align="center" width="25%"><img src="https://raw.githubusercontent.com/BensonWan958/Labthink-DSharnessStyle/master/docs/gifs/conducting.gif" width="120" alt="Conducting subagents" /><br />Conducting subagents</td>
-  </tr>
-  <tr>
-    <td align="center" width="25%"><img src="https://raw.githubusercontent.com/BensonWan958/Labthink-DSharnessStyle/master/docs/gifs/notification.gif" width="120" alt="Waiting on you" /><br />Waiting on you</td>
-    <td align="center" width="25%"><img src="https://raw.githubusercontent.com/BensonWan958/Labthink-DSharnessStyle/master/docs/gifs/error.gif" width="120" alt="Failed" /><br />Failed</td>
-    <td align="center" width="25%"><img src="https://raw.githubusercontent.com/BensonWan958/Labthink-DSharnessStyle/master/docs/gifs/happy.gif" width="120" alt="Finished" /><br />Finished</td>
-    <td align="center" width="25%"><img src="https://raw.githubusercontent.com/BensonWan958/Labthink-DSharnessStyle/master/docs/gifs/sleeping.gif" width="120" alt="Asleep" /><br />Asleep</td>
-  </tr>
-</table>
-
 ## Installation
 
 Add the package name from the official Plugins page, or install from a terminal:

@@ -21,7 +21,7 @@ dsh plugin --profile web add labthink-dsharnessstyle
 ## 本地源码 / Local checkout
 
 ```bash
-cd D:\AiTools\dsh-claude-style-master
+cd Labthink-DSharnessStyle
 npm install
 npm run build
 dsh plugin --profile web add .

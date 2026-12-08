@@ -8,9 +8,6 @@
 
 [![简体中文](https://img.shields.io/badge/lang-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-red.svg)](README.md)
 [![English](https://img.shields.io/badge/lang-English-blue.svg)](README.en.md)
-[![version](https://img.shields.io/npm/v/labthink-dsharnessstyle?style=flat&label=version&color=D97757)](https://www.npmjs.com/package/labthink-dsharnessstyle)
-[![downloads](https://img.shields.io/npm/dm/labthink-dsharnessstyle?style=flat&label=downloads&color=D97757)](https://www.npmjs.com/package/labthink-dsharnessstyle)
-[![GitHub stars](https://img.shields.io/github/stars/BensonWan958/Labthink-DSharnessStyle?style=flat&label=%E2%98%85&color=08C)](https://github.com/BensonWan958/Labthink-DSharnessStyle)
 
 </div>
 
@@ -21,36 +18,6 @@
 ### Labthink-DSharnessStyle
 
 <img src="docs/screenshots/1.jpg" alt="Labthink-DSharnessStyle 预览" width="720" />
-
-### DeepSeek
-
-<table>
-  <tr>
-    <td align="center" width="50%"><img src="https://raw.githubusercontent.com/BensonWan958/Labthink-DSharnessStyle/master/docs/screenshots/deepseek-home-light.png" alt="DeepSeek 风格编程首页（浅色）" /></td>
-    <td align="center" width="50%"><img src="https://raw.githubusercontent.com/BensonWan958/Labthink-DSharnessStyle/master/docs/screenshots/deepseek-home-dark.png" alt="DeepSeek 风格编程首页（深色）" /></td>
-  </tr>
-  <tr>
-    <td align="center" width="50%"><img src="https://raw.githubusercontent.com/BensonWan958/Labthink-DSharnessStyle/master/docs/screenshots/deepseek-conversation-light.png" alt="DeepSeek 风格对话界面（浅色）" /></td>
-    <td align="center" width="50%"><img src="https://raw.githubusercontent.com/BensonWan958/Labthink-DSharnessStyle/master/docs/screenshots/deepseek-conversation-dark.png" alt="DeepSeek 风格对话界面（深色）" /></td>
-  </tr>
-</table>
-
-> 输入框上沿站着像素小鲸鱼 Deepy，涵盖八种状态：
-
-<table>
-  <tr>
-    <td align="center" width="25%"><img src="https://raw.githubusercontent.com/BensonWan958/Labthink-DSharnessStyle/master/docs/gifs/idle.gif" width="120" alt="空闲" /><br />空闲</td>
-    <td align="center" width="25%"><img src="https://raw.githubusercontent.com/BensonWan958/Labthink-DSharnessStyle/master/docs/gifs/thinking.gif" width="120" alt="思考" /><br />思考</td>
-    <td align="center" width="25%"><img src="https://raw.githubusercontent.com/BensonWan958/Labthink-DSharnessStyle/master/docs/gifs/typing.gif" width="120" alt="写回答、调用工具" /><br />写回答、调用工具</td>
-    <td align="center" width="25%"><img src="https://raw.githubusercontent.com/BensonWan958/Labthink-DSharnessStyle/master/docs/gifs/conducting.gif" width="120" alt="指挥子代理" /><br />指挥子代理</td>
-  </tr>
-  <tr>
-    <td align="center" width="25%"><img src="https://raw.githubusercontent.com/BensonWan958/Labthink-DSharnessStyle/master/docs/gifs/notification.gif" width="120" alt="等你操作" /><br />等你操作</td>
-    <td align="center" width="25%"><img src="https://raw.githubusercontent.com/BensonWan958/Labthink-DSharnessStyle/master/docs/gifs/error.gif" width="120" alt="失败" /><br />失败</td>
-    <td align="center" width="25%"><img src="https://raw.githubusercontent.com/BensonWan958/Labthink-DSharnessStyle/master/docs/gifs/happy.gif" width="120" alt="完成" /><br />完成</td>
-  <td align="center" width="25%"><img src="https://raw.githubusercontent.com/BensonWan958/Labthink-DSharnessStyle/master/docs/gifs/sleeping.gif" width="120" alt="睡着" /><br />睡着</td>
-  </tr>
-</table>
 
 ## 安装
 
