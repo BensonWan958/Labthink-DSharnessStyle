@@ -8,9 +8,7 @@
 
 [![简体中文](https://img.shields.io/badge/lang-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-red.svg)](README.md)
 [![English](https://img.shields.io/badge/lang-English-blue.svg)](README.en.md)
-[![version](https://img.shields.io/npm/v/labthink-dsharnessstyle?style=flat&label=version&color=D97757)](https://www.npmjs.com/package/labthink-dsharnessstyle)
-[![downloads](https://img.shields.io/npm/dm/labthink-dsharnessstyle?style=flat&label=downloads&color=D97757)](https://www.npmjs.com/package/labthink-dsharnessstyle)
-[![GitHub stars](https://img.shields.io/github/stars/BensonWan958/Labthink-DSharnessStyle?style=flat&label=%E2%98%85&color=08C)](https://github.com/BensonWan958/Labthink-DSharnessStyle)
+
 
 </div>
 
